@@ -1,0 +1,304 @@
+{
+  "brand": {
+    "name": "ADmyBRAND AI Suite",
+    "tagline": "Transform Your Marketing with Intelligent AI Solutions",
+    "description": "The complete AI-powered marketing platform that drives growth through predictive analytics, automated campaigns, and personalized customer experiences.",
+    "logo_text": "ADmyBRAND",
+    "primary_color": "#6366f1",
+    "secondary_color": "#ec4899",
+    "accent_color": "#f59e0b"
+  },
+  "hero": {
+    "headline": "Transform Your Marketing with AI That Actually Works",
+    "subheadline": "ADmyBRAND AI Suite combines predictive analytics, automated campaigns, and intelligent personalization to drive 10x better marketing results for modern businesses.",
+    "cta_primary": "Start Free Trial",
+    "cta_secondary": "Watch Demo",
+    "hero_stats": [
+      {
+        "number": "10x",
+        "label": "Better ROI"
+      },
+      {
+        "number": "85%",
+        "label": "Time Saved"
+      },
+      {
+        "number": "500+",
+        "label": "Happy Clients"
+      }
+    ]
+  },
+  "features": [
+    {
+      "id": 1,
+      "icon": "\ud83e\udde0",
+      "title": "Predictive Analytics Engine",
+      "description": "Leverage advanced machine learning to predict customer behavior, optimize campaigns, and forecast marketing ROI with 95% accuracy."
+    },
+    {
+      "id": 2,
+      "icon": "\ud83e\udd16",
+      "title": "Automated Campaign Management",
+      "description": "Deploy, monitor, and optimize marketing campaigns automatically across all channels with our intelligent automation workflows."
+    },
+    {
+      "id": 3,
+      "icon": "\ud83c\udfaf",
+      "title": "Hyper-Personalization",
+      "description": "Create personalized customer experiences at scale using AI-driven content generation and dynamic user segmentation."
+    },
+    {
+      "id": 4,
+      "icon": "\ud83d\udcca",
+      "title": "Real-Time Performance Insights",
+      "description": "Get instant, actionable insights with interactive dashboards and AI-powered recommendations to maximize campaign performance."
+    },
+    {
+      "id": 5,
+      "icon": "\ud83d\udd04",
+      "title": "Omnichannel Integration",
+      "description": "Seamlessly connect all your marketing tools and channels for unified campaign management and consistent brand messaging."
+    },
+    {
+      "id": 6,
+      "icon": "\ud83d\udc8e",
+      "title": "Smart Content Generator",
+      "description": "Generate high-converting copy, social media posts, and email campaigns using our advanced natural language AI models."
+    }
+  ],
+  "pricing": {
+    "toggle_options": [
+      "Monthly",
+      "Yearly"
+    ],
+    "yearly_discount": "20% OFF",
+    "plans": [
+      {
+        "name": "Starter",
+        "description": "Perfect for small businesses and startups",
+        "monthly_price": 49,
+        "yearly_price": 39,
+        "featured": false,
+        "features": [
+          "Up to 5,000 contacts",
+          "Basic AI analytics",
+          "Email automation",
+          "Social media scheduler",
+          "24/7 email support",
+          "Basic integrations"
+        ]
+      },
+      {
+        "name": "Pro",
+        "description": "Ideal for growing businesses",
+        "monthly_price": 149,
+        "yearly_price": 119,
+        "featured": true,
+        "features": [
+          "Up to 25,000 contacts",
+          "Advanced predictive analytics",
+          "Multi-channel automation",
+          "AI content generation",
+          "Custom integrations",
+          "Priority phone support",
+          "Advanced reporting",
+          "A/B testing suite"
+        ]
+      },
+      {
+        "name": "Enterprise",
+        "description": "For large organizations",
+        "monthly_price": 299,
+        "yearly_price": 239,
+        "featured": false,
+        "features": [
+          "Unlimited contacts",
+          "Full AI suite access",
+          "White-label solutions",
+          "Dedicated account manager",
+          "Custom AI model training",
+          "Enterprise security",
+          "API access",
+          "24/7 phone support",
+          "Custom onboarding"
+        ]
+      }
+    ]
+  },
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Sarah Chen",
+      "role": "Marketing Director",
+      "company": "TechFlow Inc.",
+      "avatar": "\ud83d\udc69\u200d\ud83d\udcbc",
+      "rating": 5,
+      "quote": "ADmyBRAND AI Suite transformed our marketing ROI by 350% in just 3 months. The predictive analytics are incredibly accurate and have completely changed how we approach campaigns."
+    },
+    {
+      "id": 2,
+      "name": "Marcus Rodriguez",
+      "role": "CMO",
+      "company": "GrowthVenture",
+      "avatar": "\ud83d\udc68\u200d\ud83d\udcbb",
+      "rating": 5,
+      "quote": "The automation features saved our team 15 hours per week while improving our conversion rates. It's like having a full marketing team powered by AI working 24/7."
+    },
+    {
+      "id": 3,
+      "name": "Emily Johnson",
+      "role": "CEO",
+      "company": "Startup Labs",
+      "avatar": "\ud83d\udc69\u200d\ud83d\ude80",
+      "rating": 5,
+      "quote": "As a startup founder, ADmyBRAND gave us enterprise-level marketing capabilities without the enterprise budget. The personalization features are game-changing."
+    },
+    {
+      "id": 4,
+      "name": "David Park",
+      "role": "VP Marketing",
+      "company": "ScaleUp Digital",
+      "avatar": "\ud83d\udc68\u200d\ud83d\udcbc",
+      "rating": 5,
+      "quote": "The AI-generated content quality is outstanding. Our engagement rates improved by 240% and the time to create campaigns dropped by 80%."
+    },
+    {
+      "id": 5,
+      "name": "Lisa Thompson",
+      "role": "Marketing Manager",
+      "company": "InnovateCorp",
+      "avatar": "\ud83d\udc69\u200d\ud83d\udcbb",
+      "rating": 5,
+      "quote": "The real-time insights and predictive capabilities help us stay ahead of market trends. We've never been more confident in our marketing decisions."
+    },
+    {
+      "id": 6,
+      "name": "James Wilson",
+      "role": "Growth Hacker",
+      "company": "Digital Pioneer",
+      "avatar": "\ud83d\udc68\u200d\ud83c\udfa8",
+      "rating": 5,
+      "quote": "ADmyBRAND's omnichannel integration solved our biggest challenge - managing campaigns across multiple platforms. Everything is now seamless and automated."
+    }
+  ],
+  "faq": [
+    {
+      "id": 1,
+      "question": "How quickly can I see results with ADmyBRAND AI Suite?",
+      "answer": "Most customers see significant improvements within the first 30 days. Our AI learns from your data and begins optimizing campaigns immediately, with measurable ROI improvements typically visible within 2-4 weeks of implementation."
+    },
+    {
+      "id": 2,
+      "question": "Do I need technical expertise to use the platform?",
+      "answer": "Not at all! ADmyBRAND is designed for marketers, not developers. Our intuitive interface and guided setup process make it easy for anyone to start leveraging AI for their marketing. Plus, our support team is always available to help."
+    },
+    {
+      "id": 3,
+      "question": "Can ADmyBRAND integrate with my existing marketing tools?",
+      "answer": "Yes! We integrate with 200+ popular marketing tools including Salesforce, HubSpot, Mailchimp, Google Analytics, Facebook Ads, and many more. Our integration team can also create custom connections for enterprise clients."
+    },
+    {
+      "id": 4,
+      "question": "What kind of data does the AI need to work effectively?",
+      "answer": "ADmyBRAND works with any marketing data you have - email lists, website analytics, social media metrics, sales data, and more. The more data you provide, the more accurate the AI becomes, but we can start generating insights with minimal data."
+    },
+    {
+      "id": 5,
+      "question": "Is my data secure and private?",
+      "answer": "Absolutely. We use enterprise-grade security with end-to-end encryption, SOC 2 compliance, and GDPR adherence. Your data is never shared with third parties and you maintain complete ownership and control over all your information."
+    },
+    {
+      "id": 6,
+      "question": "Can I cancel my subscription anytime?",
+      "answer": "Yes, you can cancel your subscription at any time with no penalties or hidden fees. Your account will remain active until the end of your current billing period, and you can export all your data if needed."
+    },
+    {
+      "id": 7,
+      "question": "Do you offer training and onboarding support?",
+      "answer": "Yes! All plans include comprehensive onboarding, video tutorials, and access to our knowledge base. Pro and Enterprise plans include dedicated onboarding sessions and ongoing training to ensure your team gets maximum value from the platform."
+    },
+    {
+      "id": 8,
+      "question": "What makes ADmyBRAND different from other marketing AI tools?",
+      "answer": "ADmyBRAND combines predictive analytics, automation, and personalization in one unified platform. Unlike point solutions, we provide end-to-end AI-powered marketing capabilities with superior accuracy and ease of use, backed by continuous learning algorithms."
+    }
+  ],
+  "footer": {
+    "company_links": [
+      {
+        "name": "About Us",
+        "href": "/about"
+      },
+      {
+        "name": "Careers",
+        "href": "/careers"
+      },
+      {
+        "name": "Contact",
+        "href": "/contact"
+      },
+      {
+        "name": "Blog",
+        "href": "/blog"
+      }
+    ],
+    "product_links": [
+      {
+        "name": "Features",
+        "href": "/features"
+      },
+      {
+        "name": "Pricing",
+        "href": "/pricing"
+      },
+      {
+        "name": "Integrations",
+        "href": "/integrations"
+      },
+      {
+        "name": "API",
+        "href": "/api"
+      }
+    ],
+    "legal_links": [
+      {
+        "name": "Privacy Policy",
+        "href": "/privacy"
+      },
+      {
+        "name": "Terms of Service",
+        "href": "/terms"
+      },
+      {
+        "name": "Security",
+        "href": "/security"
+      },
+      {
+        "name": "GDPR",
+        "href": "/gdpr"
+      }
+    ],
+    "social_media": [
+      {
+        "platform": "Twitter",
+        "href": "https://twitter.com/admybrand",
+        "icon": "\ud83d\udc26"
+      },
+      {
+        "platform": "LinkedIn",
+        "href": "https://linkedin.com/company/admybrand",
+        "icon": "\ud83d\udcbc"
+      },
+      {
+        "platform": "Facebook",
+        "href": "https://facebook.com/admybrand",
+        "icon": "\ud83d\udcd8"
+      },
+      {
+        "platform": "YouTube",
+        "href": "https://youtube.com/admybrand",
+        "icon": "\ud83d\udcfa"
+      }
+    ]
+  }
+}
